@@ -71,6 +71,15 @@
   doi: 10.2196/23359
   url: https://doi.org/10.2196/23359
   citations: 3
+- title: 'Gaining Insights Into the Estimation of the Circadian Rhythms of Social
+    Activity in Older Adults From Their Telephone Call Activity With Statistical Learning:
+    Observational Study'
+  authors: Aubourg, T., Demongeot, J., Vuillerme, N.
+  venue: Journal of Medical Internet Research
+  year: 2021
+  doi: 10.2196/22339
+  url: https://doi.org/10.2196/22339
+  citations: 2
 - title: 'Circadian Rhythms in the Telephone Calls of Older Adults: Observational
     Descriptive Study'
   authors: Aubourg, T., Demongeot, J., Provost, H. et al.
@@ -96,15 +105,6 @@
   doi: 10.2196/13535
   url: https://doi.org/10.2196/13535
   citations: 4
-- title: 'Gaining Insights Into the Estimation of the Circadian Rhythms of Social
-    Activity in Older Adults From Their Telephone Call Activity With Statistical Learning:
-    Observational Study'
-  authors: Aubourg, T., Demongeot, J., Vuillerme, N.
-  venue: Journal of Medical Internet Research
-  year: 2020
-  doi: 10.2196/22339
-  url: https://doi.org/10.2196/22339
-  citations: 2
 - title: Comparison of Step Count Assessed Using Wrist- and Hip-Worn Actigraph GT3X
     in Free-Living Conditions in Young and Older Adults
   authors: Mandigout, S., Lacroix, J., Perrochon, A. et al.
@@ -112,7 +112,7 @@
   year: 2019
   doi: 10.3389/fmed.2019.00252
   url: https://doi.org/10.3389/fmed.2019.00252
-  citations: 36
+  citations: 37
 - title: 'Association between social asymmetry and depression in older adults: A phone
     Call Detail Records analysis'
   authors: Aubourg, T., Demongeot, J., Renard, F. et al.
@@ -120,7 +120,7 @@
   year: 2019
   doi: 10.1038/s41598-019-49723-8
   url: https://doi.org/10.1038/s41598-019-49723-8
-  citations: 12
+  citations: 13
 - title: 'Maxwell®: An Unsupervised Learning Approach for 5P Medicine'
   authors: Gardes, J., Maldivi, C., Boisset, D. et al.
   venue: Medinfo
